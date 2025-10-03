@@ -1,20 +1,19 @@
-# Personel Yönetim Sistemi
+# Personel YÃ¶netim Sistemi
 
-Bu proje, **C# WinForms** ve **Entity Framework Core** kullanılarak geliştirilmiş basit bir **Personel ve Gider Yönetim Sistemi** uygulamasıdır.  
-Amaç, çalışanların bilgilerini (isim, soyisim, departman, maaş, işe giriş tarihi) tutmak ve çalışanlara ait giderleri kayıt altına almaktır.  
+Bu proje, **C# WinForms** ve **Entity Framework Core** kullanÄ±larak geliÅŸtirilmiÅŸ basit bir **Personel ve Gider YÃ¶netim Sistemi** uygulamasÄ±dÄ±r.  
+AmaÃ§, Ã§alÄ±ÅŸanlarÄ±n bilgilerini (isim, soyisim, departman, maaÅŸ, iÅŸe giriÅŸ tarihi) tutmak ve Ã§alÄ±ÅŸanlara ait giderleri kayÄ±t altÄ±na almaktÄ±r.  
 
-## Özellikler
-- Çalışan ekleme, güncelleme ve silme
-- Çalışanlara ait gider ekleme ve silme
-- Giderleri tarih aralığına göre filtreleme
-- Toplam maaş ve toplam gider hesaplama
-- Gider kayıtlarını CSV/Excel çıktısı alma
-- Kullanıcı dostu basit arayüz
+## Ã–zellikler
+- Ã‡alÄ±ÅŸan ekleme, gÃ¼ncelleme ve silme
+- Ã‡alÄ±ÅŸanlara ait gider ekleme ve silme
+- Giderleri tarih aralÄ±ÄŸÄ±na gÃ¶re filtreleme
+- Toplam maaÅŸ ve toplam gider hesaplama
+- Gider kayÄ±tlarÄ±nÄ± CSV/Excel Ã§Ä±ktÄ±sÄ± alma
+- KullanÄ±cÄ± dostu basit arayÃ¼z
 
-## Kullanılan Teknolojiler
+## KullanÄ±lan Teknolojiler
 - C# (.NET 6 / WinForms)
 - Entity Framework Core
 - SQL Server (LocalDB)
-- Windows Forms DataGridView
 
 
